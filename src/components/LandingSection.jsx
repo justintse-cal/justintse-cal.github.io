@@ -37,7 +37,7 @@ export default function LandingSection({ isActive, onExploreClick }) {
 
           <p className="summary">
             Hi, I'm Justin. I work at the intersection of design, urban planning, and spatial science.
-            Currently building a climate risk analytical tool for insurance industry leaders.
+            Currently a GIS Analyst @Esri China (Hong Kong).
           </p>
 
           <button

@@ -43,6 +43,18 @@ export const PROJECTS = [
     }
   },
   {
+    id: 'Shade',
+    title: 'Shade Simulation in Hong Kong',
+    shortTitle: 'Shade Simulation',
+    theme: 'Research',
+    description: 'Developed a Python pipeline to perform tile-based shade simulation in Hong Kong using 1 meter DSM and DTM. The primary shade casting code was adopted from a MIT study ',
+    image: '/img/shade.gif',
+    images: ['/img/shade.gif'],
+    links: {
+      website: ''
+    }
+  },
+  {
     id: 'thesis-site-analysis',
     title: 'The Toxic Landscape of Denton',
     shortTitle: 'Toxic Landscape of Denton',
