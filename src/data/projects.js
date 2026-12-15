@@ -149,8 +149,8 @@ export const PROJECTS = [
     shortTitle: 'HK Car Park Assistance',
     theme: 'Applications',
     description: 'An agentic web mapping application for searching carparks using natural language, built using ArcGIS Maps SDK for JavaScript and its AI Assistant component.',
-    image: '/img/hksimilarity.png',
-    images: ['/video/census-similarity.mp4'],
+    image: '/img/carpark.png',
+    images: ['/video/carpark.mp4'],
     links: {
     }
   },
