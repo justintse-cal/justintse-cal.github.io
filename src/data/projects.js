@@ -136,11 +136,35 @@ export const PROJECTS = [
     title: 'Correlation, Seasonality, and Trends of Temperature and Aerosol Optical Depth',
     shortTitle: 'Temperature & AOD Trends',
     theme: 'Research',
-    description: 'Using satelite products to analyze seasonal trends and correlations between temperature and air quality',
+    description: 'Using satelite products to analyze seasonal trends and correlations between temperature and air quality.',
     image: '/img/LA221.jpg',
     images: ['/img/LA221.jpg'],
     links: {
       poster: 'pdf/LA221poster.pdf',
+    }
+  },
+  {
+    id: 'car-park',
+    title: 'Hong Kong Car Park Assistance',
+    shortTitle: 'HK Car Park Assistance',
+    theme: 'Applications',
+    description: 'An agentic web mapping application for searching carparks using natural language, built using ArcGIS Maps SDK for JavaScript and its AI Assistant component.',
+    image: '/img/hksimilarity.png',
+    images: ['/video/census-similarity.mp4'],
+    links: {
+    }
+  },
+  {
+    id: 'census-similarity',
+    title: 'Hong Kong Census Similarity',
+    shortTitle: 'HK Census Similarity',
+    theme: 'Applications',
+    description: 'Explore and find demographically similar Hong Kong census profile',
+    image: '/img/hksimilarity.png',
+    images: ['/img/hksimilarity.png'],
+    links: {
+      website: 'https://justintse-cal.github.io/hkSimilarityCensus/',
+      github: 'https://github.com/justintse-cal/hkSimilarityCensus/'
     }
   },
   {
